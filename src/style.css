@@ -1,0 +1,27 @@
+:root {
+  --bg: #101113;
+  --surface: #17181b;
+  --fg: #e8e6e3;
+  --dim: #8b8d93;
+  --line: #2a2c31;
+  --hover: #1e2024;
+  --accent: #7aa2f7;
+  --ok: #7bc47f;
+  --ok-bg: #1a241b;
+  --bad: #e06c6c;
+  --bad-bg: #251819;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
